@@ -1,12 +1,13 @@
 package com.example;
 
-import org.testng.annotations.Test;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.Assert;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
 
 public class LoginTest {
     WebDriver driver;
@@ -24,7 +25,6 @@ public class LoginTest {
         driver.findElement(By.id("submit")).click();
         Thread.sleep(2000);
         Assert.assertTrue(driver.getPageSource().contains("Logged In Successfully"));
-        System.out.println("Đăng nhập thành công");
     }
     @AfterClass
     public void tearDown() {
