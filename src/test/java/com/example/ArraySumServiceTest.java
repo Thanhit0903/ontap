@@ -30,4 +30,11 @@ class ArraySumServiceTest {
     void TestSumArray_ElementsGreaterThan1000() {
         assertThrows(IllegalArgumentException.class, () -> service.sumArray(new int[]{1500, 2000}));
     }
+    @Test
+    void TestSumArray_EmptyArray() {
+        int[] arr = {};
+        int expected = 0;
+        int result = service.sumArray(arr);
+        assertEquals(expected, result);
+    }
 }
